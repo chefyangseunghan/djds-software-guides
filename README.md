@@ -17,6 +17,8 @@ This repository contains public documentation only. It does not include applicat
 
 [Browse the Payhip store](https://payhip.com/DJDSStudio) · [Browse the Gumroad store](https://yangseunghan.gumroad.com/)
 
+The Korean demonstration videos show earlier interface versions. Use the current product listing and manual for the supplied version, regional limits, licensing and price. EYES SCHEDULE payroll-related country modes and Restaurant RM currency/SMS support have regional limits.
+
 ## Before buying
 
 - Read the current product page for the price, included version, supported languages, installation requirements, license terms, delivery process and refund policy.
@@ -25,6 +27,11 @@ This repository contains public documentation only. It does not include applicat
 - Do not post your activation key, API key, order details or personal information in public issues.
 
 ## ToonEasy — photo text and speech bubbles
+
+<a href="https://yangseunghan.gumroad.com/l/hzuhcj"><img src="./tooneasy.png" alt="ToonEasy text and speech-bubble editor — actual application example" width="760"></a>
+
+[▶ Product demonstration — Korean video (MP4)](./tooneasy-demo-ko.mp4) · [Product details and purchase](https://yangseunghan.gumroad.com/l/hzuhcj)
+
 
 ToonEasy is designed for turning photos into captioned images and visual stories. The supplied R50 feature reference includes:
 
@@ -40,13 +47,28 @@ Visual sound-effect text does not play audio. Script comparison is not OCR. Inte
 
 ## EYES SCHEDULE
 
+<a href="https://yangseunghan.gumroad.com/l/jcnvpp"><img src="./eyes-schedule.png" alt="EYES SCHEDULE staff scheduling — example data" width="760"></a>
+
+[▶ Product demonstration — Korean video (MP4)](./eyes-schedule-demo-ko.mp4) · [Product details and purchase](https://yangseunghan.gumroad.com/l/jcnvpp)
+
+
 A Windows tool for scheduling and staff management. Consult the current listing and manual for the supported workflow, language selection, backup procedures and deployment requirements.
 
 ## Restaurant RM
 
+<a href="https://yangseunghan.gumroad.com/l/ehtxy"><img src="./restaurant-rm.png" alt="Restaurant RM reservations and guest management — example data" width="760"></a>
+
+[▶ Product demonstration — Korean video (MP4)](./restaurant-rm-demo-ko.mp4) · [Product details and purchase](https://yangseunghan.gumroad.com/l/ehtxy)
+
+
 A Windows tool for restaurant reservations, seating and guest information. Read the current manual before setting up any tablet or local-network connection. Do not publish customer information or connection codes.
 
 ## DJDS Shorts Search
+
+<a href="https://yangseunghan.gumroad.com/l/ruhcte"><img src="./djds-shorts-search.png" alt="DJDS Shorts Search — YouTube and TikTok research interface" width="760"></a>
+
+[Product details and purchase](https://yangseunghan.gumroad.com/l/ruhcte)
+
 
 Research video candidates using supported search conditions, compare available metrics and keep reference links. The product also includes a TikTok exploration workflow described in its manual.
 
